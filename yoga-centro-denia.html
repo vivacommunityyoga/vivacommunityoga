@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoga en el Centro de Dénia, Miércoles 9:30 | Viva Community Yoga</title>
+<meta name="description" content="Clase de yoga en el centro de Dénia, en Calle Diana 22. Miércoles de 9:30 a 10:30, grupo de máximo 8 personas y todos los niveles. Reserva tu plaza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet"></noscript>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --t: #3DBBBB; --td: #1E4A52; --a: #C4A882;
+    --cr: #F5EFE4; --w: #FFFFFF; --n: #111111;
+    --tx: #333333; --ts: #888888;
+    --verano-bg: #FBF3E7; --verano-line: #D9B98A;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Cormorant Garamond', Georgia, serif; background: var(--cr); color: var(--tx); overflow-x: hidden; font-size: 22px; line-height: 1.7; }
+
+  section { padding: 72px 48px; }
+  .container { max-width: 860px; margin: 0 auto; }
+  .ey { font-size: 13px; letter-spacing: 6px; text-transform: uppercase; color: var(--t); margin-bottom: 14px; font-weight: 600; display: block; }
+  .h2 { font-family: 'Playfair Display', serif; font-size: clamp(32px, 4vw, 50px); font-weight: 700; color: var(--td); line-height: 1.15; margin-bottom: 20px; }
+  .body { font-size: 24px; font-weight: 300; line-height: 1.8; color: var(--tx); }
+  .line { width: 52px; height: 1.5px; background: var(--a); margin: 26px 0; }
+  .btn { display: inline-block; background: var(--t); color: var(--w); font-family: 'Cormorant Garamond', serif; font-size: 16px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; padding: 18px 44px; border-radius: 2px; text-decoration: none; transition: background 0.2s; }
+  .btn:hover { background: var(--td); }
+
+  /* MINI HERO */
+  .mini-hero { background: var(--td); padding: 64px 48px 48px; text-align: center; }
+  .mini-hero .back { display: inline-block; color: rgba(255,255,255,0.55); font-size: 14px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; margin-bottom: 24px; }
+  .mini-hero .back:hover { color: #3DBBBB; }
+  .mini-hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(32px, 5vw, 54px); font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 14px; }
+  .mini-hero p { font-size: 21px; font-weight: 300; color: rgba(255,255,255,0.7); max-width: 560px; margin: 0 auto; }
+
+  /* BADGE DE TEMPORADA */
+  .temp-badge { display: inline-block; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; font-weight: 600; padding: 8px 20px; border-radius: 30px; margin-bottom: 18px; }
+  .temp-badge.ahora { background: rgba(61,187,187,0.15); color: #3DBBBB; border: 1px solid #3DBBBB; }
+  .temp-badge.verano { background: rgba(196,168,130,0.2); color: #8a6d3f; border: 1px solid var(--verano-line); }
+
+  /* PRECIOS */
+  .prec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
+  .prec-card { text-align: center; padding: 24px 16px; border-radius: 4px; }
+  .prec-label { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+  .prec-num { font-family: 'Playfair Display', serif; font-size: 32px; font-weight: 700; }
+
+  /* SECCIÓN AHORA (otoño) */
+  .sec-ahora { background: var(--n); color: #fff; }
+  .sec-ahora .prec-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(196,168,130,0.3); }
+  .sec-ahora .prec-card.feat { background: rgba(61,187,187,0.12); border: 1px solid #3DBBBB; }
+  .sec-ahora .prec-label { color: rgba(255,255,255,0.55); }
+  .sec-ahora .prec-card.feat .prec-label { color: #3DBBBB; }
+  .sec-ahora .prec-num { color: #fff; }
+  .sec-ahora .h2 { color: #fff; }
+  .sec-ahora .body { color: rgba(255,255,255,0.72); }
+  .db-box { margin-top: 32px; background: rgba(255,255,255,0.06); border: 1px solid rgba(196,168,130,0.25); border-radius: 4px; padding: 28px 32px; text-align: left; }
+  .db-box .db-ey { font-size: 13px; letter-spacing: 5px; text-transform: uppercase; color: #3DBBBB; margin-bottom: 8px; }
+  .db-box .db-title { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+  .db-box p { font-size: 18px; font-weight: 300; color: rgba(255,255,255,0.8); line-height: 1.6; margin-bottom: 14px; }
+  .wa-link { display: inline-flex; align-items: center; gap: 8px; background: #3DBBBB; color: #fff; font-family: 'Cormorant Garamond', serif; font-size: 15px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 12px 22px; border-radius: 2px; text-decoration: none; }
+  .priv-box { margin-top: 16px; background: rgba(30,74,82,0.5); border: 1px solid rgba(196,168,130,0.25); border-radius: 4px; padding: 22px 28px; text-align: left; }
+  .mapa-btn { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.1); color: #fff; font-family: 'Cormorant Garamond', serif; font-size: 15px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 14px 28px; border-radius: 2px; text-decoration: none; margin-top: 24px; }
+
+  /* SECCIÓN VERANO */
+  .sec-verano { background: var(--verano-bg); }
+  .sec-verano .prec-card { background: #fff; border: 1px solid var(--verano-line); }
+  .sec-verano .prec-card.feat { background: var(--a); border: 1px solid var(--a); }
+  .sec-verano .prec-card.feat .prec-label, .sec-verano .prec-card.feat .prec-num { color: #fff; }
+  .sec-verano .prec-label { color: #8a6d3f; }
+  .sec-verano .prec-num { color: var(--td); }
+  .verano-nota { background: #fff; border: 1px dashed var(--verano-line); border-radius: 4px; padding: 20px 24px; margin-top: 24px; font-size: 18px; color: #8a6d3f; font-style: italic; }
+
+  /* GALERÍA */
+  .galeria { display: grid; grid-template-columns: 1fr 1fr; }
+  .galeria img { width: 100%; height: 260px; object-fit: cover; display: block; }
+
+  /* RESERVA */
+  .reserva { background: var(--td); }
+  .reserva .ey { color: rgba(255,255,255,0.4); }
+  .reserva .h2 { color: var(--w); }
+  .reserva .body { color: rgba(255,255,255,0.72); margin-bottom: 28px; }
+  .reserva .line { background: rgba(255,255,255,0.2); }
+  .form-wrap { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; padding: 44px 48px; }
+  .fg { margin-bottom: 24px; }
+  .fg label { display: block; font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.9); margin-bottom: 12px; }
+  .fg input, .fg select { width: 100%; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.4); border-radius: 2px; padding: 18px 22px; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 300; color: var(--w); outline: none; -webkit-appearance: none; }
+  .fg input::placeholder { color: rgba(255,255,255,0.6); }
+  .fg select option { background: var(--td); color: var(--w); }
+  .cancel-nota { font-size: 18px; color: rgba(255,255,255,0.9); margin: 20px 0; font-style: italic; padding: 16px 20px; background: rgba(255,255,255,0.1); border-radius: 2px; line-height: 1.65; }
+  .error-nota { display:none; background: rgba(220,53,69,0.15); border: 1px solid rgba(220,53,69,0.4); color: #ff6b7a; padding: 14px 18px; border-radius: 2px; font-size: 17px; margin-bottom: 16px; }
+
+  /* FOOTER */
+  footer { background: var(--n); padding: 56px 48px; text-align: center; }
+  .fn { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: rgba(255,255,255,0.85); letter-spacing: 2px; margin-bottom: 8px; }
+  .fd { font-size: 18px; font-weight: 300; color: rgba(255,255,255,0.48); margin-bottom: 8px; }
+  .ft { font-size: 13px; color: rgba(255,255,255,0.8); letter-spacing: 3px; text-transform: uppercase; margin-bottom: 20px; }
+  footer a { font-size: 18px; color: rgba(255,255,255,0.4); text-decoration: none; letter-spacing: 2px; }
+  footer a:hover { color: var(--t); }
+
+  @media (max-width: 720px) {
+    .testi-grid { grid-template-columns: 1fr !important; }
+    section { padding: 48px 24px; }
+    .prec-grid { grid-template-columns: 1fr; }
+    .galeria { grid-template-columns: 1fr; }
+    .form-wrap { padding: 28px 22px; }
+  }
+
+  /* NAV */
+  .navbar { position: static; z-index: 20; display: flex; align-items: center; justify-content: space-between; padding: 18px 32px; background: var(--td); border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 700; color: #fff; text-decoration: none; letter-spacing: 1px; white-space: nowrap; }
+  .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
+  .nav-links a { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-weight: 600; color: rgba(255,255,255,0.85); text-decoration: none; letter-spacing: 0.5px; white-space: nowrap; transition: color 0.2s; }
+  .nav-links a:hover { color: #3DBBBB; }
+  .nav-right { display: flex; align-items: center; gap: 18px; }
+  .nav-lang a { font-size: 14px; letter-spacing: 1px; text-decoration: none; font-weight: 400; }
+  .nav-lang a.on { color: #3DBBBB; font-weight: 700; }
+  .nav-lang a.off { color: rgba(255,255,255,0.5); }
+  .nav-book { background: #3DBBBB; color: #fff; font-family: 'Cormorant Garamond', serif; font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 10px 20px; border-radius: 2px; text-decoration: none; white-space: nowrap; transition: background 0.2s; }
+  .nav-book:hover { background: #2da0a0; }
+  .nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 6px; z-index: 30; }
+  .nav-burger span { width: 24px; height: 2px; background: #fff; display: block; transition: 0.2s; }
+  .nav-mobile { display: none; }
+
+  @media (max-width: 1180px) {
+    .nav-links { display: none; }
+    .navbar .nav-right > .nav-lang, .navbar .nav-right > .nav-book { display: none; }
+    .nav-burger { display: flex; }
+    .navbar { padding: 16px 20px; }
+    .nav-logo { font-size: 17px; }
+    .nav-mobile { display: block; position: fixed; top: 0; right: 0; height: 100vh; width: min(78vw, 320px); background: var(--td); z-index: 25; padding: 90px 32px 32px; transform: translateX(100%); transition: transform 0.25s ease; box-shadow: -8px 0 30px rgba(0,0,0,0.3); }
+    .nav-mobile.open { transform: translateX(0); }
+    .nav-mobile a { display: block; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #fff; text-decoration: none; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .nav-mobile .nav-book { display: inline-block; margin-top: 24px; }
+    .nav-mobile .nav-lang { margin-top: 20px; font-size: 16px; }
+    .nav-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 22; }
+    .nav-overlay.open { display: block; }
+  }
+
+  .mini-hero .datos-rapidos { font-size: 18px; color: rgba(255,255,255,0.85); margin-top: 18px; letter-spacing: .3px; }
+  .hero-ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+  .hero-ctas a { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 14px 26px; border-radius: 2px; text-decoration: none; }
+  .hero-ctas .cta-main { background: #3DBBBB; color: #fff; }
+  .hero-ctas .cta-sec { border: 1px solid rgba(255,255,255,0.5); color: #fff; }
+  .practico { text-align: left; max-width: 640px; margin: 0 auto 28px; }
+  .practico p { font-size: 21px; font-weight: 300; color: rgba(255,255,255,0.85); line-height: 1.6; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .practico strong { color: #3DBBBB; font-weight: 600; }
+  .precios { display: flex; gap: 14px; max-width: 640px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+  .precios .pc { flex: 1; min-width: 150px; background: rgba(255,255,255,0.07); border: 1px solid rgba(196,168,130,0.3); border-radius: 4px; padding: 18px 14px; }
+  .precios .pc.feat { background: rgba(61,187,187,0.12); border-color: #3DBBBB; }
+  .precios .pl { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 6px; }
+  .precios .feat .pl { color: #3DBBBB; }
+  .precios .pn { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #fff; }
+</style>
+<meta name="google-site-verification" content="g1k3jGIfjvrv2o0xOlAYyPJcsqfuTXhWI1szzVGploQ">
+<link rel="canonical" href="https://vivacommunityyoga.com/yoga-centro-denia.html">
+<link rel="alternate" hreflang="es" href="https://vivacommunityyoga.com/yoga-centro-denia.html">
+<link rel="alternate" hreflang="en" href="https://vivacommunityyoga.com/en/yoga-denia-town-centre.html">
+<link rel="alternate" hreflang="x-default" href="https://vivacommunityyoga.com/yoga-centro-denia.html">
+<meta property="og:title" content="Yoga en el centro de Dénia, los miércoles · Viva Community Yoga">
+<meta property="og:description" content="Ocho esterillas, una sala tranquila y una hora para soltar la mochila a mitad de semana.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vivacommunityyoga.com/yoga-centro-denia.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Viva Community Yoga">
+
+<!-- Structured Data, Service -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Clase de yoga en el centro de Dénia (miércoles 9:30)",
+  "description": "Clase de yoga de una hora en sala, cada miércoles de 9:30 a 10:30 en Calle Diana 22, en el centro de Dénia, junto a Marqués de Campo. Grupo de máximo 8 personas, todos los niveles, en español e inglés. Con Naylín. Desde el 16 de diciembre de 2026.",
+  "url": "https://vivacommunityyoga.com/yoga-centro-denia.html",
+  "serviceType": "Clase de yoga",
+  "provider": {
+    "@id": "https://vivacommunityyoga.com/#business"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Dénia"
+  },
+  "availableLanguage": [
+    "es",
+    "en"
+  ],
+  "hoursAvailable": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": "Wednesday",
+    "opens": "09:30",
+    "closes": "10:30",
+    "validFrom": "2026-12-16"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "15",
+      "priceCurrency": "EUR",
+      "name": "Clase suelta"
+    },
+    {
+      "@type": "Offer",
+      "price": "40",
+      "priceCurrency": "EUR",
+      "name": "Bono 3 clases"
+    },
+    {
+      "@type": "Offer",
+      "price": "60",
+      "priceCurrency": "EUR",
+      "name": "Bono 5 clases"
+    }
+  ]
+}
+</script>
+
+<meta property="og:image" content="https://vivacommunityyoga.com/images/hero-bg.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vivacommunityyoga.com/images/hero-bg.jpeg">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="/" class="nav-logo">Viva Community Yoga</a>
+  <ul class="nav-links">
+    <li><a href="/yoga-centro-denia.html">Yoga en el centro</a></li>
+    <li><a href="/yoga-en-la-playa.html">Yoga en la playa</a></li>
+    <li><a href="/privadas.html">Clases privadas</a></li>
+    <li><a href="/yoga-for-life/">Yoga For Life</a></li>
+    <li><a href="/agenda.html">Calendario</a></li>
+    <li><a href="/faq.html">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <span class="nav-lang"><a href="/yoga-centro-denia.html" class="on">ES</a> · <a href="/en/yoga-denia-town-centre.html" class="off">EN</a></span>
+    <a href="/yoga-en-la-playa.html#reserva" class="nav-book">Reservar</a>
+    <button class="nav-burger" onclick="toggleMenu()" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
+<div class="nav-mobile" id="navMobile">
+  <a href="/yoga-centro-denia.html">Yoga en el centro</a>
+  <a href="/yoga-en-la-playa.html">Yoga en la playa</a>
+  <a href="/privadas.html">Clases privadas</a>
+  <a href="/yoga-for-life/">Yoga For Life</a>
+  <a href="/agenda.html">Calendario</a>
+  <a href="/faq.html">FAQ</a>
+  <span class="nav-lang"><a href="/yoga-centro-denia.html" class="on">ES</a> · <a href="/en/yoga-denia-town-centre.html" class="off">EN</a></span>
+  <a href="/yoga-en-la-playa.html#reserva" class="nav-book">Reservar</a>
+</div>
+<script>
+  function toggleMenu() {
+    document.getElementById('navMobile').classList.toggle('open');
+    document.getElementById('navOverlay').classList.toggle('open');
+  }
+</script>
+
+<!-- MINI HERO -->
+<section class="mini-hero">
+  <a href="/" class="back">← Viva Community Yoga</a>
+  <h1>Yoga en el centro de Dénia, los miércoles</h1>
+  <p>Una sala tranquila, ocho esterillas y una hora para soltar la mochila a mitad de semana... y llevarte el gozo puesto.</p>
+  <p class="datos-rapidos">Miércoles de 9:30 a 10:30 · Calle Diana 22 · Máximo 8 personas · Con Naylín · Desde el 16 de diciembre</p>
+  <div class="hero-ctas">
+    <a href="#reserva" class="cta-main">Reservar mi plaza</a>
+    <a href="https://wa.me/34635993658?text=Hola%2C%20me%20interesa%20la%20clase%20de%20yoga%20de%20los%20mi%C3%A9rcoles%20en%20Calle%20Diana.%20%C2%BFQueda%20plaza%3F" target="_blank" rel="noopener" class="cta-sec">Prefiero preguntar antes</a>
+  </div>
+</section>
+
+<section style="background:var(--cr);">
+  <div class="container">
+    <span class="ey">La clase de los miércoles</span>
+    <h2 class="h2">El mismo yoga, otro paisaje.</h2>
+    <div class="line"></div>
+    <p class="body">El sábado practicamos frente al mar. El miércoles, en nuestra sala de la calle Diana, en pleno centro, a dos pasos de Marqués de Campo.</p>
+    <p class="body" style="margin-top:18px;">Cambia el paisaje, no lo que venimos a compartir... el deleite de moverse, de respirar sin prisa, de estar aquí. De dejar en la puerta lo que llevas cargando desde el lunes y descubrir que, al salir, no hace falta volver a cogerlo todo.</p>
+  </div>
+</section>
+
+<section style="background:var(--w);">
+  <div class="container">
+    <h2 class="h2">La playa te abre. La sala te recoge.</h2>
+    <div class="line"></div>
+    <p class="body">En la playa el horizonte hace mucho por ti. Hay luz, viento, olas, y el cuerpo se expande casi solo.</p>
+    <p class="body" style="margin-top:18px;">En la sala el espacio te sostiene. Sin arena y sin viento, con más silencio, el cuerpo puede ir más despacio y escuchar con más detalle.</p>
+    <p class="body" style="margin-top:18px;">No tienes que elegir. Hay quien viene a las dos y hay quien se queda con una. Lo que buscamos en ambas es lo mismo... que salgas pensando qué bien me siento, y que eso te acompañe el resto del día.</p>
+    <p class="body" style="margin-top:18px;"><a href="/yoga-en-la-playa.html" style="color:var(--td);">¿Te apetece el mar? Los sábados a las 8:30 practicamos en Los Baños Sunshine →</a></p>
+  </div>
+</section>
+
+<section style="background:var(--cr);">
+  <div class="container">
+    <h2 class="h2">Ocho esterillas, ni una más.</h2>
+    <div class="line"></div>
+    <p class="body">Somos como mucho ocho personas. Así podemos saber tu nombre, ver cómo llegas ese día y acompañar tu práctica sin prisa. Por eso conviene reservar con antelación.</p>
+    <p class="body" style="margin-top:18px;">La clase sale adelante a partir de cuatro personas. Si algún miércoles no llegamos, te avisamos por WhatsApp el día antes.</p>
+  </div>
+</section>
+
+<section style="background:var(--w);">
+  <div class="container">
+    <h2 class="h2">Qué pasa en una hora de miércoles.</h2>
+    <div class="line"></div>
+    <p class="body">Llegas con la cabeza llena. Te descalzas, te sientas, respiras. Nos movemos para sentir, no para demostrar nada. Hay momentos de fuerza, de juego y de quietud. Al final paramos de verdad. Y antes de irte, un momento para notar cómo estás ahora.</p>
+    <p class="body" style="margin-top:18px;">Los miércoles te acompaña <a href="https://naylinnunez.com" style="color:var(--td);">Naylín</a>. La base es la tradición Sivananda, en la que se formó en India, y lo que le pone encima es el gusto por practicar.</p>
+  </div>
+</section>
+
+<section style="background:var(--cr);">
+  <div class="container">
+    <h2 class="h2">Para quién es.</h2>
+    <div class="line"></div>
+    <p class="body">Para quien vive en Dénia y quiere un respiro fijo a mitad de semana. Para quien nunca ha hecho yoga y prefiere empezar en un grupo pequeño. Para quien ya practica y echa de menos una sala tranquila en invierno. Y para quien viene los sábados y quiere un segundo encuentro.</p>
+  </div>
+</section>
+
+<section class="sec-ahora" id="practico">
+  <div class="container" style="text-align:center;">
+    <span class="temp-badge ahora">Lo práctico</span>
+    <h2 class="h2">Cuándo, dónde y cuánto.</h2>
+    <div class="line" style="margin-left:auto;margin-right:auto;"></div>
+    <div class="practico">
+      <p><strong>Cuándo</strong> · Miércoles de 9:30 a 10:30, desde el 16 de diciembre</p>
+      <p><strong>Dónde</strong> · Calle Diana 22, 03700 Dénia, en el centro, junto a Marqués de Campo</p>
+      <p><strong>Plazas</strong> · Máximo 8 personas. La clase se confirma a partir de 4</p>
+      <p><strong>Qué llevar</strong> · Ropa cómoda. En la sala hay esterillas, avísanos al reservar si necesitas una</p>
+      <p><strong>Idioma</strong> · Español e inglés, con Naylín</p>
+    </div>
+    <div class="precios">
+      <div class="pc"><div class="pl">Clase suelta</div><div class="pn">15€</div></div>
+      <div class="pc feat"><div class="pl">Bono 3 clases</div><div class="pn">40€</div></div>
+      <div class="pc"><div class="pl">Bono 5 clases</div><div class="pn">60€</div></div>
+    </div>
+    <p style="font-size:17px;color:rgba(255,255,255,0.6);margin-top:14px;">Los bonos valen para las clases de los miércoles y de los sábados.</p>
+    <a href="https://maps.google.com/?q=Calle+Diana+22+03700+D%C3%A9nia" target="_blank" rel="noopener" class="mapa-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Cómo llegar
+    </a>
+    <p style="font-size:16px;color:rgba(255,255,255,0.5);margin-top:12px;font-style:italic;">Viva Community Yoga · Calle Diana 22, Dénia</p>
+  </div>
+</section>
+
+<!-- RESERVA -->
+<section class="reserva" id="reserva">
+  <div class="container">
+    <span class="ey">Reserva</span>
+    <h2 class="h2">Elige tu clase y asegura tu plaza.</h2>
+    <div class="line"></div>
+    <p class="body">Elige tu clase, paga online y tu plaza queda confirmada al instante.</p>
+
+    <div class="form-wrap" id="form-wrap">
+
+      <div class="fg">
+        <label for="tipo">¿Qué tipo de clase?</label>
+        <select id="tipo" required onchange="mostrarCampos()">
+          <option value="">Elige...</option>
+          <option value="grupal">Clase grupal · desde 15€</option>
+          <option value="privada">Clase privada · desde 65€</option>
+          <option value="bono-existente">Ya tengo un bono · Reservar mi próxima clase</option>
+        </select>
+      </div>
+
+      <div class="fg">
+        <label for="nombre">Tu nombre</label>
+        <input type="text" id="nombre" placeholder="Nombre" required/>
+      </div>
+
+      <div class="fg">
+        <label for="telefono">Tu WhatsApp</label>
+        <input type="tel" id="telefono" placeholder="600 000 000" required/>
+      </div>
+
+      <!-- Campos clase grupal -->
+      <div id="campos-grupal" style="display:none;">
+        <div class="fg">
+          <label for="fecha">¿Qué día quieres venir?</label>
+          <input type="date" id="fecha" onchange="actualizarHoras()"/>
+        </div>
+        <input type="hidden" id="hora" value=""/>
+        <p id="hora-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Miércoles de 9:30 a 10:30 en el centro · Sábados de 8:30 a 9:30 en la playa.</p>
+        <div class="fg">
+          <label for="bono">Precio</label>
+          <select id="bono">
+            <option value="suelta">Clase suelta · 15€</option>
+            <option value="bono3">Bono 3 clases · 40€</option>
+            <option value="bono5">Bono 5 clases · 60€</option>
+          </select>
+        </div>
+      </div>
+      <div id="error-12h" class="error-nota">⚠️ Esta clase empieza en menos de 12 horas. Por favor elige otra fecha o escríbenos directamente por WhatsApp.</div>
+
+
+      <!-- Campos clase privada -->
+      <div id="campos-privada" style="display:none;">
+        <div class="fg">
+          <label for="personas-privada">Número de personas</label>
+          <select id="personas-privada" onchange="actualizarPrecioPrivada()">
+            <option value="1" data-precio="65" data-stripe="https://buy.stripe.com/bJe28s9H6chV0ce4XwdZ60t">1 persona · 65€</option>
+            <option value="2" data-precio="80" data-stripe="https://buy.stripe.com/dRm4gAcTi5TxaQScpYdZ60u">2 personas · 80€</option>
+            <option value="mas" data-precio="" data-stripe="">Más de 2 personas</option>
+          </select>
+        </div>
+        <div id="precio-privada-info" style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:#3DBBBB;text-align:center;margin:8px 0 16px;">
+          Total: 65€
+        </div>
+        <div id="aviso-mas-personas" style="display:none;background:rgba(61,187,187,0.12);border:1px solid rgba(61,187,187,0.3);color:rgba(255,255,255,0.85);padding:14px 18px;border-radius:2px;font-size:18px;line-height:1.65;margin-bottom:8px;">
+          Para grupos de más de 2 personas escríbenos por WhatsApp y te damos precio. 👉 <a href="https://wa.me/34635993658?text=Hola%2C%20me%20interesa%20una%20clase%20privada%20para%20más%20de%202%20personas." target="_blank" style="color:#3DBBBB;">Escríbenos aquí</a>
+        </div>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.7;margin:8px 0 16px;">
+          Tras el pago te contactamos por WhatsApp para coordinar el horario y el lugar.
+        </p>
+      </div>
+
+      <!-- Campos bono ya comprado -->
+      <div id="campos-bono" style="display:none;">
+        <p style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.7;margin:0 0 16px;">
+          Esto es solo para reservar tu plaza, no vuelve a cobrarte, tu bono ya está pagado.
+        </p>
+        <div class="fg">
+          <label for="fecha-bono">¿Qué día quieres venir?</label>
+          <input type="date" id="fecha-bono" onchange="actualizarHorasBono()"/>
+        </div>
+        <input type="hidden" id="hora-bono" value=""/>
+        <p id="hora-bono-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Miércoles de 9:30 a 10:30 en el centro · Sábados de 8:30 a 9:30 en la playa.</p>
+      </div>
+      <div id="esterilla-wrap" style="display:none;margin:0 0 20px;">
+        <label for="esterilla" style="display:flex;align-items:flex-start;gap:12px;font-size:19px;font-weight:300;color:rgba(255,255,255,0.9);line-height:1.5;cursor:pointer;"><input type="checkbox" id="esterilla" style="width:22px;height:22px;margin-top:4px;accent-color:#3DBBBB;flex:none;"/> Necesito esterilla (en la sala hay esterillas, solo dinos si quieres una)</label>
+      </div>
+      <div id="error-12h-bono" class="error-nota">⚠️ Esta clase empieza en menos de 12 horas. Por favor elige otra fecha o escríbenos directamente por WhatsApp.</div>
+
+      <div class="cancel-nota">⚠️ Cancelación gratuita si avisas con más de 24h de antelación.<br>Las reservas deben hacerse con al menos 12 horas de antelación.</div>
+
+      <p style="font-family:'Cormorant Garamond',serif;font-size:16px;color:rgba(255,255,255,0.75);text-align:center;margin-bottom:16px;">🔒 Pago seguro · Confirmación inmediata · Cancelación gratuita hasta 24h antes</p>
+
+      <button id="sub-btn" onclick="procesarReserva()" style="width:100%;background:#3DBBBB;color:#fff;border:none;border-radius:2px;padding:18px 32px;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;letter-spacing:3px;text-transform:uppercase;cursor:pointer;margin-top:8px;transition:background 0.2s;" onmouseover="this.style.background='#2da0a0'" onmouseout="this.style.background='#3DBBBB'">Pagar y reservar plaza →</button>
+    </div>
+
+    <div id="form-ok" style="display:none;text-align:center;padding:48px 0;">
+      <div style="font-size:48px;margin-bottom:16px;">🌊</div>
+      <p style="font-family:'Playfair Display',serif;font-size:28px;color:#fff;margin-bottom:8px;">¡Plaza reservada!</p>
+      <p style="font-size:18px;color:rgba(255,255,255,0.7);">Te hemos enviado la confirmación por email.</p>
+    </div>
+
+    <p style="text-align:center;margin-top:24px;font-size:17px;color:rgba(255,255,255,0.5);">¿Tienes dudas antes de reservar? Consulta nuestras <a href="/faq.html" style="color:#3DBBBB;text-decoration:none;border-bottom:1px solid rgba(61,187,187,0.4);">preguntas frecuentes</a>.</p>
+  </div>
+</section>
+
+<section style="background:var(--cr);">
+  <div class="container" style="text-align:center;">
+    <p class="body" style="font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,32px);color:var(--td);line-height:1.4;">No practicamos para alejarnos de la vida. Practicamos para vivirla con más gozo, también un miércoles cualquiera.</p>
+    <p class="body" style="margin-top:22px;font-size:20px;">Si llueve el sábado, la clase de la playa también se viene aquí, a la misma hora.</p>
+  </div>
+</section>
+
+<footer class="vcy-foot">
+<style>
+  .vcy-foot{background:#111;padding:52px 24px;text-align:center}
+  .vcy-foot .vf-logo{width:72px;height:72px;margin:0 auto 14px;display:block;opacity:.9}
+  .vcy-foot .vf-name{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;color:rgba(255,255,255,.88);letter-spacing:1px;margin-bottom:8px}
+  .vcy-foot .vf-txt{font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;color:rgba(255,255,255,.55);line-height:1.6;margin:0}
+  .vcy-foot .vf-txt a{color:rgba(255,255,255,.75);text-decoration:none;letter-spacing:0;font-size:17px}
+  .vcy-foot .vf-social{display:flex;justify-content:center;gap:14px;margin:22px 0 18px}
+  .vcy-foot .vf-social a{width:42px;height:42px;border:1px solid rgba(255,255,255,.28);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.8);letter-spacing:0}
+  .vcy-foot .vf-social a:hover{color:#3DBBBB;border-color:#3DBBBB}
+  .vcy-foot .vf-links{font-family:'Cormorant Garamond',Georgia,serif;font-size:16px;color:rgba(255,255,255,.35);line-height:2}
+  .vcy-foot .vf-links a{color:rgba(255,255,255,.6);text-decoration:none;letter-spacing:.5px;font-size:16px}
+  .vcy-foot .vf-links a:hover{color:#3DBBBB}
+  .vcy-foot .vf-legal a{color:rgba(255,255,255,.38);font-size:14px}
+</style>
+  <img class="vf-logo" src="/images/logo.png" width="72" height="72" alt="Viva Community Yoga" loading="lazy">
+  <div class="vf-name">Viva Community Yoga</div>
+  <p class="vf-txt">Yoga en Dénia, todo el año · Calle Diana 22, Dénia (miércoles) · Los Baños Sunshine, Carrer Riu Grande 12 (sábados)</p>
+  <p class="vf-txt">Profesoras: <a href="https://natideprati.com">Nati</a> y <a href="https://naylinnunez.com">Naylín</a></p>
+  <div class="vf-social">
+    <a href="https://www.instagram.com/vivacommunityyoga" target="_blank" rel="noopener" aria-label="Instagram de Viva Community Yoga"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://www.facebook.com/vivacommunityyoga" target="_blank" rel="noopener" aria-label="Facebook de Viva Community Yoga"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
+    <a href="https://g.page/r/CcWlaGu4fJIvECE" target="_blank" rel="noopener" aria-label="Viva Community Yoga en Google Maps"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></a>
+  </div>
+  <div class="vf-links"><a href="https://g.page/r/CcWlaGu4fJIvECE/review" target="_blank" rel="noopener">★ Déjanos una reseña en Google</a></div>
+  <div class="vf-links"><a href="/yoga-centro-denia.html">Yoga en el centro de Dénia</a> · <a href="/agenda.html">Calendario</a> · <a href="/faq.html">Preguntas frecuentes</a> · <a href="/donde-hacer-yoga-en-denia.html">Dónde hacer yoga en Dénia</a></div>
+  <div class="vf-links vf-legal"><a href="/aviso-legal.html">Aviso legal</a> · <a href="/politica-de-privacidad.html">Privacidad</a> · <a href="/politica-de-cookies.html">Cookies</a></div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/34635993658?text=Hola%2C%20me%20interesa%20la%20clase%20de%20yoga%20de%20los%20mi%C3%A9rcoles%20en%20Calle%20Diana.%20%C2%BFQueda%20plaza%3F"
+   target="_blank"
+   style="position:fixed;bottom:20px;right:20px;width:62px;height:62px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.5);z-index:999999;text-decoration:none;-webkit-tap-highlight-color:transparent;"
+>
+  <svg width="34" height="34" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+  var STRIPE = {
+    suelta: 'https://buy.stripe.com/00w28s3iIgyb9MOey6dZ60q',
+    bono3:  'https://buy.stripe.com/00weVe06w3Lpf78blUdZ60r',
+    bono5:  'https://buy.stripe.com/8x2dRa06w6XB9MOblUdZ60s',
+    privada:'https://buy.stripe.com/bJe28s9H6chV0ce4XwdZ60t'
+  };
+  var CLASE_DATES = ['2026-09-19','2026-09-26','2026-10-03','2026-10-10','2026-10-17','2026-10-24','2026-10-31','2026-11-07','2026-11-14','2026-11-21','2026-11-28','2026-12-05','2026-12-12','2026-12-19','2027-01-09','2027-01-16','2027-01-23','2027-01-30','2027-02-06','2027-02-13','2027-02-20','2027-02-27','2027-03-06','2027-03-13','2027-03-20','2027-03-27'];
+  var MIERCOLES_DATES = ['2026-12-16','2027-01-13','2027-01-20','2027-01-27','2027-02-03','2027-02-10','2027-02-17','2027-02-24','2027-03-03','2027-03-10','2027-03-17','2027-03-24','2027-03-31'];
+
+  function mostrarCampos() {
+    var tipo = document.getElementById('tipo').value;
+    document.getElementById('campos-grupal').style.display = tipo === 'grupal' ? 'block' : 'none';
+    document.getElementById('campos-privada').style.display = tipo === 'privada' ? 'block' : 'none';
+    document.getElementById('campos-bono').style.display = tipo === 'bono-existente' ? 'block' : 'none';
+    if (tipo === 'grupal' || tipo === 'bono-existente') {
+      var hoy = new Date();
+      var minStr = hoy.toISOString().split('T')[0];
+      document.getElementById('fecha').min = minStr;
+      document.getElementById('fecha-bono').min = minStr;
+    }
+    var btn = document.getElementById('sub-btn');
+    toggleEsterilla();
+    btn.textContent = tipo === 'bono-existente' ? 'Reservar mi plaza →' : 'Pagar y reservar plaza →';
+  }
+
+  // Clases los miércoles (9:30h, sala del centro) y los sábados (8:30h, playa). La hora se asigna sola al elegir la fecha
+  function actualizarHorarioSelect(fechaVal, horaInput) {
+    var info = document.getElementById(horaInput.id + '-info');
+    horaInput.value = '';
+    if (!fechaVal) { info.textContent = 'Miércoles de 9:30 a 10:30 en el centro · Sábados de 8:30 a 9:30 en la playa.'; toggleEsterilla(); return; }
+    if (fechaVal === '2026-11-28') {
+      horaInput.value = '10:30h';
+      info.textContent = '🌊 Sábado 28 nov: clase a las 10:30h en la playa de Els Molins (ese día no es en Los Baños Sunshine).';
+    } else if (CLASE_DATES.indexOf(fechaVal) > -1) {
+      horaInput.value = '8:30h';
+      info.textContent = '🌅 Sábado a las 8:30h en la playa, en Los Baños Sunshine. Clase de una hora.';
+    } else if (MIERCOLES_DATES.indexOf(fechaVal) > -1) {
+      horaInput.value = '9:30h';
+      info.textContent = '🌿 Miércoles de 9:30 a 10:30 en nuestra sala de Calle Diana 22, en el centro de Dénia. Grupo de máximo 8 personas. La clase se confirma a partir de 4 personas, y si no llegamos te avisamos por WhatsApp el día antes.';
+    } else {
+      info.textContent = 'Ese día no hay clase. Elige un miércoles o un sábado del calendario.';
+    }
+    toggleEsterilla();
+  }
+
+  function esMiercoles(f) { return MIERCOLES_DATES.indexOf(f) > -1; }
+  function fechaActiva() {
+    var t = document.getElementById('tipo').value;
+    return t === 'bono-existente' ? document.getElementById('fecha-bono').value : (t === 'grupal' ? document.getElementById('fecha').value : '');
+  }
+  function toggleEsterilla() {
+    var w = document.getElementById('esterilla-wrap');
+    if (w) w.style.display = esMiercoles(fechaActiva()) ? 'block' : 'none';
+  }
+  function extraMiercoles(f) {
+    if (!esMiercoles(f)) return '';
+    return ' | Sala Calle Diana 22' + (document.getElementById('esterilla').checked ? ' | Necesita esterilla' : '');
+  }
+
+  function actualizarHoras() {
+    var fechaVal = document.getElementById('fecha').value;
+    actualizarHorarioSelect(fechaVal, document.getElementById('hora'));
+  }
+
+  function actualizarHorasBono() {
+    var fechaVal = document.getElementById('fecha-bono').value;
+    actualizarHorarioSelect(fechaVal, document.getElementById('hora-bono'));
+  }
+
+  function validar12h(fechaStr, horaStr) {
+    var hm = horaStr.replace('h','').split(':');
+    var claseDate = new Date(fechaStr + 'T' + hm[0].padStart(2,'0') + ':' + (hm[1]||'00') + ':00');
+    return (claseDate - new Date()) / 3600000 >= 12;
+  }
+
+  function actualizarPrecioPrivada() {
+    var sel = document.getElementById('personas-privada');
+    var precio = sel.options[sel.selectedIndex].getAttribute('data-precio');
+    var aviso = document.getElementById('aviso-mas-personas');
+    var info = document.getElementById('precio-privada-info');
+    if (sel.value === 'mas') {
+      aviso.style.display = 'block';
+      info.style.display = 'none';
+    } else {
+      aviso.style.display = 'none';
+      info.style.display = 'block';
+      info.textContent = 'Total: ' + precio + '€';
+    }
+  }
+
+  function procesarReserva() {
+    var tipo = document.getElementById('tipo').value;
+    var nombre = document.getElementById('nombre').value.trim();
+    var tel = document.getElementById('telefono').value.trim();
+    if (!tipo || !nombre || !tel) { alert('Por favor indica tu nombre, WhatsApp y tipo de clase.'); return; }
+
+    if (tipo === 'bono-existente') {
+      var fechaB = document.getElementById('fecha-bono').value;
+      var horaB = document.getElementById('hora-bono').value;
+      if (!fechaB || !horaB || horaB === '') { alert('Por favor elige un día con clase.'); return; }
+      if (!validar12h(fechaB, horaB)) { document.getElementById('error-12h-bono').style.display = 'block'; return; }
+      document.getElementById('error-12h-bono').style.display = 'none';
+      var resumenBono = nombre + ' | ' + tel + ' | ' + fechaB + ' ' + horaB + extraMiercoles(fechaB) + ' | Reserva con bono ya comprado (sin cobro)';
+
+      fetch('https://formspree.io/f/mwvdlgyv', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify({ nombre: nombre, telefono: tel, reserva: resumenBono, tipo: tipo })
+      }).catch(function(){}).finally(function() {
+        document.getElementById('form-wrap').style.display = 'none';
+        document.getElementById('form-ok').style.display = 'block';
+      });
+      return;
+    }
+
+    var stripeUrl, resumen;
+
+    if (tipo === 'grupal') {
+      var fecha = document.getElementById('fecha').value;
+      var hora = document.getElementById('hora').value;
+      var bono = document.getElementById('bono').value;
+      if (!fecha || !hora || hora === '') { alert('Por favor elige un día con clase.'); return; }
+      if (!validar12h(fecha, hora)) { document.getElementById('error-12h').style.display = 'block'; return; }
+      document.getElementById('error-12h').style.display = 'none';
+      var bonoLabel = {'suelta':'Clase suelta 15€','bono3':'Bono 3 clases 40€','bono5':'Bono 5 clases 60€'}[bono];
+      resumen = nombre + ' | ' + tel + ' | ' + fecha + ' ' + hora + extraMiercoles(fecha) + ' | ' + bonoLabel;
+      stripeUrl = STRIPE[bono] + '?client_reference_id=' + encodeURIComponent(resumen);
+    } else {
+      var sel = document.getElementById('personas-privada');
+      if (sel.value === 'mas') { alert('Para grupos de más de 2 personas escríbenos por WhatsApp.'); return; }
+      var stripeLink = sel.options[sel.selectedIndex].getAttribute('data-stripe');
+      var precio = sel.options[sel.selectedIndex].getAttribute('data-precio');
+      resumen = nombre + ' | ' + tel + ' | clase privada ' + sel.value + ' persona(s) ' + precio + '€';
+      stripeUrl = stripeLink + '?client_reference_id=' + encodeURIComponent(resumen);
+    }
+
+    fetch('https://formspree.io/f/mwvdlgyv', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify({ nombre: nombre, telefono: tel, reserva: resumen, tipo: tipo })
+    }).catch(function(){}).finally(function() {
+      window.location.href = stripeUrl;
+    });
+
+    setTimeout(function() {
+      window.location.href = stripeUrl;
+    }, 1500);
+  }
+
+  // Autocompletar el formulario si llega desde un enlace con parámetros
+  // (por ejemplo, desde el calendario: yoga-en-la-playa.html?tipo=grupal&fecha=2026-09-26#reserva)
+  (function() {
+    var params = new URLSearchParams(window.location.search);
+    var tipoParam = params.get('tipo') || 'grupal';
+    var fechaParam = params.get('fecha') || (function(){ var lim = new Date(Date.now() + 12*3600000); for (var i = 0; i < MIERCOLES_DATES.length; i++) { if (new Date(MIERCOLES_DATES[i] + 'T09:30:00') >= lim) return MIERCOLES_DATES[i]; } return ''; })();
+    if (!tipoParam) return;
+    var tipoSelect = document.getElementById('tipo');
+    var tieneOpcion = Array.prototype.some.call(tipoSelect.options, function(o) { return o.value === tipoParam; });
+    if (!tieneOpcion) return;
+    tipoSelect.value = tipoParam;
+    mostrarCampos();
+    if (fechaParam) {
+      if (tipoParam === 'grupal') {
+        document.getElementById('fecha').value = fechaParam;
+        actualizarHoras();
+      } else if (tipoParam === 'bono-existente') {
+        document.getElementById('fecha-bono').value = fechaParam;
+        actualizarHorasBono();
+      }
+    }
+  })();
+</script>
+<!-- ===== COOKIE BANNER (ES) ===== -->
+<style>
+  .cookie-banner { display:none; position:fixed; bottom:0; left:0; right:0; z-index:99998; background:#111; border-top:1px solid rgba(196,168,130,0.3); padding:22px 28px; }
+  .cookie-banner-inner { max-width:1100px; margin:0 auto; display:flex; align-items:center; gap:28px; flex-wrap:wrap; }
+  .cookie-text { flex:1; min-width:240px; font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; font-weight:300; color:rgba(255,255,255,0.8); line-height:1.6; margin:0; }
+  .cookie-text a { color:#3DBBBB; text-decoration:underline; }
+  .cookie-actions { display:flex; gap:10px; flex-wrap:wrap; }
+  .cookie-btn { font-family:'Cormorant Garamond',Georgia,serif; font-size:14px; font-weight:600; letter-spacing:1px; text-transform:uppercase; padding:11px 20px; border-radius:2px; cursor:pointer; border:none; white-space:nowrap; }
+  .cookie-btn-outline { background:transparent; border:1px solid rgba(255,255,255,0.35); color:#fff; }
+  .cookie-btn-outline:hover { border-color:#3DBBBB; color:#3DBBBB; }
+  .cookie-btn-solid { background:#3DBBBB; color:#fff; }
+  .cookie-btn-solid:hover { background:#2da0a0; }
+
+  .cookie-settings-modal { display:none; position:fixed; inset:0; z-index:99999; background:rgba(0,0,0,0.55); align-items:center; justify-content:center; padding:20px; }
+  .cookie-settings-box { background:#fff; border-radius:6px; max-width:520px; width:100%; padding:36px 32px; max-height:85vh; overflow-y:auto; }
+  .cookie-settings-box h3 { font-family:'Playfair Display',Georgia,serif; font-size:26px; color:#1E4A52; margin-bottom:18px; }
+  .cookie-cat { border-bottom:1px solid rgba(196,168,130,0.25); padding:16px 0; }
+  .cookie-cat:last-of-type { border-bottom:none; }
+  .cookie-cat-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
+  .cookie-cat-name { font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:600; color:#1E4A52; }
+  .cookie-cat-desc { font-family:'Cormorant Garamond',Georgia,serif; font-size:16px; font-weight:300; color:#555; line-height:1.5; }
+  .cookie-switch { position:relative; width:44px; height:24px; flex-shrink:0; }
+  .cookie-switch input { opacity:0; width:0; height:0; }
+  .cookie-slider { position:absolute; inset:0; background:#ccc; border-radius:24px; cursor:pointer; transition:0.2s; }
+  .cookie-slider::before { content:''; position:absolute; height:18px; width:18px; left:3px; bottom:3px; background:#fff; border-radius:50%; transition:0.2s; }
+  .cookie-switch input:checked + .cookie-slider { background:#3DBBBB; }
+  .cookie-switch input:checked + .cookie-slider::before { transform:translateX(20px); }
+  .cookie-switch input:disabled + .cookie-slider { background:#3DBBBB; opacity:0.5; cursor:not-allowed; }
+  .cookie-settings-actions { display:flex; gap:10px; margin-top:24px; flex-wrap:wrap; }
+  .cookie-settings-actions .cookie-btn-outline { border-color:rgba(30,74,82,0.3); color:#1E4A52; }
+  .cookie-settings-actions .cookie-btn-outline:hover { border-color:#3DBBBB; color:#3DBBBB; }
+
+  @media (max-width:720px) {
+    .cookie-banner { padding:18px 20px; }
+    .cookie-actions { width:100%; }
+    .cookie-actions .cookie-btn { flex:1; }
+  }
+</style>
+
+<div id="cookieBanner" class="cookie-banner">
+  <div class="cookie-banner-inner">
+    <p class="cookie-text">Usamos cookies propias y, si las aceptas, de terceros para mejorar tu experiencia. Puedes aceptarlas todas, rechazarlas, o elegir cuáles. Más información en nuestra <a href="/politica-de-cookies.html">Política de Cookies</a>.</p>
+    <div class="cookie-actions">
+      <button class="cookie-btn cookie-btn-outline" onclick="vcyCookieReject()">Rechazar</button>
+      <button class="cookie-btn cookie-btn-outline" onclick="vcyCookieShowSettings()">Personalizar</button>
+      <button class="cookie-btn cookie-btn-solid" onclick="vcyCookieAcceptAll()">Aceptar todas</button>
+    </div>
+  </div>
+</div>
+
+<div id="cookieSettings" class="cookie-settings-modal">
+  <div class="cookie-settings-box">
+    <h3>Preferencias de cookies</h3>
+    <div class="cookie-cat">
+      <div class="cookie-cat-top">
+        <span class="cookie-cat-name">Necesarias</span>
+        <label class="cookie-switch"><input type="checkbox" checked disabled><span class="cookie-slider"></span></label>
+      </div>
+      <p class="cookie-cat-desc">Imprescindibles para que la web funcione (por ejemplo, recordar tu elección de cookies). No se pueden desactivar.</p>
+    </div>
+    <div class="cookie-cat">
+      <div class="cookie-cat-top">
+        <span class="cookie-cat-name">Analíticas</span>
+        <label class="cookie-switch"><input type="checkbox" id="ckAnalytics"><span class="cookie-slider"></span></label>
+      </div>
+      <p class="cookie-cat-desc">Nos ayudan a entender cómo se usa la web para mejorarla. Actualmente no tenemos ninguna activa.</p>
+    </div>
+    <div class="cookie-cat">
+      <div class="cookie-cat-top">
+        <span class="cookie-cat-name">Marketing</span>
+        <label class="cookie-switch"><input type="checkbox" id="ckMarketing"><span class="cookie-slider"></span></label>
+      </div>
+      <p class="cookie-cat-desc">Para mostrar publicidad relevante en redes sociales. Actualmente no tenemos ninguna activa.</p>
+    </div>
+    <div class="cookie-settings-actions">
+      <button class="cookie-btn cookie-btn-outline" onclick="vcyCookieCloseSettings()">Cancelar</button>
+      <button class="cookie-btn cookie-btn-solid" onclick="vcyCookieSaveSettings()">Guardar preferencias</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function vcyGetConsent(){ try { return JSON.parse(localStorage.getItem('vcy_cookie_consent')); } catch(e){ return null; } }
+  function vcySetConsent(obj){
+    obj.date = Date.now();
+    localStorage.setItem('vcy_cookie_consent', JSON.stringify(obj));
+    document.getElementById('cookieBanner').style.display = 'none';
+    document.getElementById('cookieSettings').style.display = 'none';
+  }
+  function vcyCookieAcceptAll(){ vcySetConsent({necessary:true, analytics:true, marketing:true}); }
+  function vcyCookieReject(){ vcySetConsent({necessary:true, analytics:false, marketing:false}); }
+  function vcyCookieShowSettings(){
+    var c = vcyGetConsent() || {analytics:false, marketing:false};
+    document.getElementById('ckAnalytics').checked = !!c.analytics;
+    document.getElementById('ckMarketing').checked = !!c.marketing;
+    document.getElementById('cookieSettings').style.display = 'flex';
+  }
+  function vcyCookieCloseSettings(){ document.getElementById('cookieSettings').style.display = 'none'; }
+  function vcyCookieSaveSettings(){
+    vcySetConsent({
+      necessary:true,
+      analytics: document.getElementById('ckAnalytics').checked,
+      marketing: document.getElementById('ckMarketing').checked
+    });
+  }
+  document.addEventListener('DOMContentLoaded', function(){
+    if(!vcyGetConsent()){ document.getElementById('cookieBanner').style.display = 'block'; }
+  });
+</script>
+<!-- ===== FIN COOKIE BANNER ===== -->
+</body>
+</html>

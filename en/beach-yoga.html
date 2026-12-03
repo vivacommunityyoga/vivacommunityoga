@@ -126,7 +126,7 @@
   .nav-burger span { width: 24px; height: 2px; background: #fff; display: block; transition: 0.2s; }
   .nav-mobile { display: none; }
 
-  @media (max-width: 900px) {
+  @media (max-width: 1180px) {
     .nav-links { display: none; }
     .navbar .nav-right > .nav-lang, .navbar .nav-right > .nav-book { display: none; }
     .nav-burger { display: flex; }
@@ -152,27 +152,46 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="Viva Community Yoga">
 
-<!-- Structured Data, Local Business -->
+<!-- Structured Data, Service -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://vivacommunityyoga.com/#business",
-  "name": "Viva Community Yoga",
-  "description": "Beach yoga in Dénia, at Los Baños Sunshine. Weekly Saturday class all year round. Classes in English and Spanish.",
+  "@type": "Service",
+  "name": "Beach yoga class in Dénia (Saturdays 8:30am)",
+  "description": "One-hour yoga class by the sea, every Saturday at 8:30am at Los Baños Sunshine (Carrer Riu Grande 12, Les Marines beach), all year round. All levels, taught in English and Spanish. If it rains, the class moves to the room at Calle Diana 22.",
   "url": "https://vivacommunityyoga.com/en/beach-yoga.html",
-  "telephone": "+34635993658",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Carrer Riu Grande 12",
-    "addressLocality": "Dénia",
-    "addressRegion": "Alicante",
-    "addressCountry": "ES"
+  "serviceType": "Yoga class",
+  "provider": {
+    "@id": "https://vivacommunityyoga.com/#business"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 38.8417, "longitude": 0.1097 },
-  "priceRange": "15€ - 65€",
-  "knowsLanguage": ["es", "en"],
-  "sameAs": ["https://www.instagram.com/vivacommunityyoga"]
+  "areaServed": {
+    "@type": "City",
+    "name": "Dénia"
+  },
+  "availableLanguage": [
+    "es",
+    "en"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "15",
+      "priceCurrency": "EUR",
+      "name": "Drop-in class"
+    },
+    {
+      "@type": "Offer",
+      "price": "40",
+      "priceCurrency": "EUR",
+      "name": "3-class pass"
+    },
+    {
+      "@type": "Offer",
+      "price": "60",
+      "priceCurrency": "EUR",
+      "name": "5-class pass"
+    }
+  ]
 }
 </script>
 
@@ -185,6 +204,7 @@
 <nav class="navbar">
   <a href="/en/" class="nav-logo">Viva Community Yoga</a>
   <ul class="nav-links">
+    <li><a href="/en/yoga-denia-town-centre.html">Town-centre yoga</a></li>
     <li><a href="/en/beach-yoga.html">Beach yoga</a></li>
     <li><a href="/en/private.html">Private classes</a></li>
     <li><a href="/en/yoga-for-life/">Yoga For Life</a></li>
@@ -201,6 +221,7 @@
 </nav>
 <div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
 <div class="nav-mobile" id="navMobile">
+  <a href="/en/yoga-denia-town-centre.html">Town-centre yoga</a>
   <a href="/en/beach-yoga.html">Beach yoga</a>
   <a href="/en/private.html">Private classes</a>
   <a href="/en/yoga-for-life/">Yoga For Life</a>
@@ -229,7 +250,12 @@
     <span class="temp-badge ahora">Current season</span>
     <h2 class="h2">Every Saturday at Los Baños Sunshine, Dénia.</h2>
     <div class="line" style="margin-left:auto;margin-right:auto;"></div>
-    <p class="body">All year round, every Saturday at 8:30am: a one-hour class to come back to your body, breathe, and practise. All levels, no experience needed. Classes are taught in English and Spanish. <a href="/en/agenda.html" style="color:#3DBBBB;">See upcoming classes →</a></p>
+    <p class="body">All year round, every Saturday at 8:30am: a one-hour class to come back to your body, breathe, and practise. All levels, no experience needed. Classes are taught in English and Spanish. If it rains, the class moves to our room at Calle Diana 22, same time. <a href="/en/agenda.html" style="color:#3DBBBB;">See upcoming classes →</a></p>
+
+    <div class="priv-box" style="margin-bottom:8px;">
+      <a href="/en/yoga-denia-town-centre.html" style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#3DBBBB;text-decoration:none;display:block;margin-bottom:6px;">Prefer a weekday?</a>
+      <span style="font-size:17px;color:rgba(255,255,255,0.75);">On Wednesdays at 9:30am we practise in our town-centre room at Calle Diana 22, eight people max. <a href="/en/yoga-denia-town-centre.html" style="color:#3DBBBB;">See the Wednesday class →</a></span>
+    </div>
 
 
     <div class="priv-box">
@@ -318,11 +344,11 @@
       <!-- Group class fields -->
       <div id="campos-grupal" style="display:none;">
         <div class="fg">
-          <label for="fecha">Which Saturday would you like to come?</label>
+          <label for="fecha">Which day would you like to come?</label>
           <input type="date" id="fecha" onchange="actualizarHoras()"/>
         </div>
         <input type="hidden" id="hora" value=""/>
-        <p id="hora-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Class runs from 8:30 to 9:30am.</p>
+        <p id="hora-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Wednesdays 9:30 to 10:30am in the town centre · Saturdays 8:30 to 9:30am on the beach.</p>
         <div class="fg">
           <label for="bono">Price</label>
           <select id="bono">
@@ -362,11 +388,14 @@
           This is only to reserve your spot, it won't charge you again, your pass is already paid.
         </p>
         <div class="fg">
-          <label for="fecha-bono">Which Saturday would you like to come?</label>
+          <label for="fecha-bono">Which day would you like to come?</label>
           <input type="date" id="fecha-bono" onchange="actualizarHorasBono()"/>
         </div>
         <input type="hidden" id="hora-bono" value=""/>
-        <p id="hora-bono-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Class runs from 8:30 to 9:30am.</p>
+        <p id="hora-bono-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Wednesdays 9:30 to 10:30am in the town centre · Saturdays 8:30 to 9:30am on the beach.</p>
+      </div>
+      <div id="esterilla-wrap" style="display:none;margin:0 0 20px;">
+        <label for="esterilla" style="display:flex;align-items:flex-start;gap:12px;font-size:19px;font-weight:300;color:rgba(255,255,255,0.9);line-height:1.5;cursor:pointer;"><input type="checkbox" id="esterilla" style="width:22px;height:22px;margin-top:4px;accent-color:#3DBBBB;flex:none;"/> I need a mat (there are mats in the room, just let us know if you'd like one)</label>
       </div>
       <div id="error-12h-bono" class="error-nota">⚠️ This class starts in less than 12 hours. Please choose another date or message us directly on WhatsApp.</div>
 
@@ -417,7 +446,7 @@
 </style>
   <img class="vf-logo" src="/images/logo.png" width="72" height="72" alt="Viva Community Yoga" loading="lazy">
   <div class="vf-name">Viva Community Yoga</div>
-  <p class="vf-txt">Yoga in Dénia, all year round · Los Baños Sunshine, Carrer Riu Grande 12</p>
+  <p class="vf-txt">Yoga in Dénia, all year round · Calle Diana 22, Dénia (Wednesdays) · Los Baños Sunshine, Carrer Riu Grande 12 (Saturdays)</p>
   <p class="vf-txt">Teachers: <a href="https://natideprati.com">Nati</a> &amp; <a href="https://naylinnunez.com">Naylín</a></p>
   <div class="vf-social">
     <a href="https://www.instagram.com/vivacommunityyoga" target="_blank" rel="noopener" aria-label="Viva Community Yoga on Instagram"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
@@ -425,7 +454,7 @@
     <a href="https://g.page/r/CcWlaGu4fJIvECE" target="_blank" rel="noopener" aria-label="Viva Community Yoga on Google Maps"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></a>
   </div>
   <div class="vf-links"><a href="https://g.page/r/CcWlaGu4fJIvECE/review" target="_blank" rel="noopener">★ Leave us a Google review</a></div>
-  <div class="vf-links"><a href="/en/agenda.html">Upcoming classes</a> · <a href="/en/faq.html">FAQ</a> · <a href="/en/where-to-do-yoga-in-denia.html">Where to do yoga in Dénia</a></div>
+  <div class="vf-links"><a href="/en/yoga-denia-town-centre.html">Yoga in Dénia town centre</a> · <a href="/en/agenda.html">Upcoming classes</a> · <a href="/en/faq.html">FAQ</a> · <a href="/en/where-to-do-yoga-in-denia.html">Where to do yoga in Dénia</a></div>
   <div class="vf-links vf-legal"><a href="/en/legal-notice.html">Legal notice</a> · <a href="/en/privacy-policy.html">Privacy</a> · <a href="/en/cookies-policy.html">Cookies</a></div>
 </footer>
 
@@ -445,6 +474,7 @@
     privada:'https://buy.stripe.com/bJe28s9H6chV0ce4XwdZ60t'
   };
   var CLASE_DATES = ['2026-09-19','2026-09-26','2026-10-03','2026-10-10','2026-10-17','2026-10-24','2026-10-31','2026-11-07','2026-11-14','2026-11-21','2026-11-28','2026-12-05','2026-12-12','2026-12-19','2027-01-09','2027-01-16','2027-01-23','2027-01-30','2027-02-06','2027-02-13','2027-02-20','2027-02-27','2027-03-06','2027-03-13','2027-03-20','2027-03-27'];
+  var MIERCOLES_DATES = ['2026-12-16','2027-01-13','2027-01-20','2027-01-27','2027-02-03','2027-02-10','2027-02-17','2027-02-24','2027-03-03','2027-03-10','2027-03-17','2027-03-24','2027-03-31'];
 
   function mostrarCampos() {
     var tipo = document.getElementById('tipo').value;
@@ -458,23 +488,42 @@
       document.getElementById('fecha-bono').min = minStr;
     }
     var btn = document.getElementById('sub-btn');
+    toggleEsterilla();
     btn.textContent = tipo === 'bono-existente' ? 'Reserve my spot →' : 'Pay and reserve spot →';
   }
 
-  // Solo hay una clase los sábados (8:30h), así que la hora se asigna sola al elegir la fecha
+  // Wednesday classes (9:30, town-centre room) and Saturday classes (8:30, beach). Time is set automatically from the date
   function actualizarHorarioSelect(fechaVal, horaInput) {
     var info = document.getElementById(horaInput.id + '-info');
     horaInput.value = '';
-    if (!fechaVal) { info.textContent = 'Class runs from 8:30 to 9:30am.'; return; }
+    if (!fechaVal) { info.textContent = 'Wednesdays 9:30 to 10:30am in the town centre · Saturdays 8:30 to 9:30am on the beach.'; toggleEsterilla(); return; }
     if (fechaVal === '2026-11-28') {
       horaInput.value = '10:30h';
       info.textContent = '🌊 Saturday 28 Nov: class at 10:30am on Els Molins beach (not at Los Baños Sunshine that day).';
     } else if (CLASE_DATES.indexOf(fechaVal) > -1) {
       horaInput.value = '8:30h';
-      info.textContent = '🌅 Saturday at 8:30am, one-hour class.';
+      info.textContent = '🌅 Saturday at 8:30am on the beach, at Los Baños Sunshine. One-hour class.';
+    } else if (MIERCOLES_DATES.indexOf(fechaVal) > -1) {
+      horaInput.value = '9:30h';
+      info.textContent = '🌿 Wednesday 9:30 to 10:30am in our room at Calle Diana 22, in Dénia town centre. Eight people max. The class goes ahead with at least 4 people, and if we don\'t get there we\'ll let you know on WhatsApp the day before.';
     } else {
-      info.textContent = 'No class on this day. Please choose a Saturday from the calendar.';
+      info.textContent = 'No class on this day. Please choose a Wednesday or a Saturday from the calendar.';
     }
+    toggleEsterilla();
+  }
+
+  function esMiercoles(f) { return MIERCOLES_DATES.indexOf(f) > -1; }
+  function fechaActiva() {
+    var t = document.getElementById('tipo').value;
+    return t === 'bono-existente' ? document.getElementById('fecha-bono').value : (t === 'grupal' ? document.getElementById('fecha').value : '');
+  }
+  function toggleEsterilla() {
+    var w = document.getElementById('esterilla-wrap');
+    if (w) w.style.display = esMiercoles(fechaActiva()) ? 'block' : 'none';
+  }
+  function extraMiercoles(f) {
+    if (!esMiercoles(f)) return '';
+    return ' | Room Calle Diana 22' + (document.getElementById('esterilla').checked ? ' | Needs a mat' : '');
   }
 
   function actualizarHoras() {
@@ -517,10 +566,10 @@
     if (tipo === 'bono-existente') {
       var fechaB = document.getElementById('fecha-bono').value;
       var horaB = document.getElementById('hora-bono').value;
-      if (!fechaB || !horaB || horaB === '') { alert('Please choose a Saturday with a class.'); return; }
+      if (!fechaB || !horaB || horaB === '') { alert('Please choose a day with a class.'); return; }
       if (!validar12h(fechaB, horaB)) { document.getElementById('error-12h-bono').style.display = 'block'; return; }
       document.getElementById('error-12h-bono').style.display = 'none';
-      var resumenBono = nombre + ' | ' + tel + ' | ' + fechaB + ' ' + horaB + ' | Booking with existing pass (no charge)';
+      var resumenBono = nombre + ' | ' + tel + ' | ' + fechaB + ' ' + horaB + extraMiercoles(fechaB) + ' | Booking with existing pass (no charge)';
 
       fetch('https://formspree.io/f/mwvdlgyv', {
         method: 'POST',
@@ -539,11 +588,11 @@
       var fecha = document.getElementById('fecha').value;
       var hora = document.getElementById('hora').value;
       var bono = document.getElementById('bono').value;
-      if (!fecha || !hora || hora === '') { alert('Please choose a Saturday with a class.'); return; }
+      if (!fecha || !hora || hora === '') { alert('Please choose a day with a class.'); return; }
       if (!validar12h(fecha, hora)) { document.getElementById('error-12h').style.display = 'block'; return; }
       document.getElementById('error-12h').style.display = 'none';
       var bonoLabel = {'suelta':'Single class €15','bono3':'3-class pass €40','bono5':'5-class pass €60'}[bono];
-      resumen = nombre + ' | ' + tel + ' | ' + fecha + ' ' + hora + ' | ' + bonoLabel;
+      resumen = nombre + ' | ' + tel + ' | ' + fecha + ' ' + hora + extraMiercoles(fecha) + ' | ' + bonoLabel;
       stripeUrl = STRIPE[bono] + '?client_reference_id=' + encodeURIComponent(resumen);
     } else {
       var sel = document.getElementById('personas-privada');
