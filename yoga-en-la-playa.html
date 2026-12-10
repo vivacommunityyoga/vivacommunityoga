@@ -126,7 +126,7 @@
   .nav-burger span { width: 24px; height: 2px; background: #fff; display: block; transition: 0.2s; }
   .nav-mobile { display: none; }
 
-  @media (max-width: 1180px) {
+  @media (max-width: 900px) {
     .nav-links { display: none; }
     .navbar .nav-right > .nav-lang, .navbar .nav-right > .nav-book { display: none; }
     .nav-burger { display: flex; }
@@ -152,46 +152,27 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Viva Community Yoga">
 
-<!-- Structured Data, Service -->
+<!-- Structured Data, Local Business -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Clase de yoga en la playa en Dénia (sábados 8:30)",
-  "description": "Clase de yoga de una hora frente al mar, cada sábado a las 8:30 en Los Baños Sunshine (Carrer Riu Grande 12, playa de Les Marines), todo el año. Todos los niveles, en español e inglés. Si llueve, la clase se hace en la sala de Calle Diana 22.",
+  "@type": "LocalBusiness",
+  "@id": "https://vivacommunityyoga.com/#business",
+  "name": "Viva Community Yoga",
+  "description": "Yoga en la playa en Dénia, en Los Baños Sunshine. Clase semanal de sábado todo el año. Clases en español e inglés.",
   "url": "https://vivacommunityyoga.com/yoga-en-la-playa.html",
-  "serviceType": "Clase de yoga",
-  "provider": {
-    "@id": "https://vivacommunityyoga.com/#business"
+  "telephone": "+34635993658",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Carrer Riu Grande 12",
+    "addressLocality": "Dénia",
+    "addressRegion": "Alicante",
+    "addressCountry": "ES"
   },
-  "areaServed": {
-    "@type": "City",
-    "name": "Dénia"
-  },
-  "availableLanguage": [
-    "es",
-    "en"
-  ],
-  "offers": [
-    {
-      "@type": "Offer",
-      "price": "15",
-      "priceCurrency": "EUR",
-      "name": "Clase suelta"
-    },
-    {
-      "@type": "Offer",
-      "price": "40",
-      "priceCurrency": "EUR",
-      "name": "Bono 3 clases"
-    },
-    {
-      "@type": "Offer",
-      "price": "60",
-      "priceCurrency": "EUR",
-      "name": "Bono 5 clases"
-    }
-  ]
+  "geo": { "@type": "GeoCoordinates", "latitude": 38.8417, "longitude": 0.1097 },
+  "priceRange": "15€ - 65€",
+  "knowsLanguage": ["es", "en"],
+  "sameAs": ["https://www.instagram.com/vivacommunityyoga"]
 }
 </script>
 
@@ -204,7 +185,6 @@
 <nav class="navbar">
   <a href="/" class="nav-logo">Viva Community Yoga</a>
   <ul class="nav-links">
-    <li><a href="/yoga-centro-denia.html">Yoga en el centro</a></li>
     <li><a href="/yoga-en-la-playa.html">Yoga en la playa</a></li>
     <li><a href="/privadas.html">Clases privadas</a></li>
     <li><a href="/yoga-for-life/">Yoga For Life</a></li>
@@ -221,7 +201,6 @@
 </nav>
 <div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
 <div class="nav-mobile" id="navMobile">
-  <a href="/yoga-centro-denia.html">Yoga en el centro</a>
   <a href="/yoga-en-la-playa.html">Yoga en la playa</a>
   <a href="/privadas.html">Clases privadas</a>
   <a href="/yoga-for-life/">Yoga For Life</a>
@@ -250,18 +229,13 @@
     <span class="temp-badge ahora">Temporada actual</span>
     <h2 class="h2">Cada sábado en Los Baños Sunshine, Dénia.</h2>
     <div class="line" style="margin-left:auto;margin-right:auto;"></div>
-    <p class="body">Todo el año, cada sábado a las 8:30h: una clase de una hora para volver al cuerpo, respirar y practicar. Todos los niveles, sin experiencia previa. Las clases son en español e inglés. Si llueve, la clase se hace en nuestra sala de Calle Diana 22, a la misma hora. <a href="/agenda.html" style="color:#3DBBBB;">Ver las próximas clases →</a></p>
-
-    <div class="priv-box" style="margin-bottom:8px;">
-      <a href="/yoga-centro-denia.html" style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#3DBBBB;text-decoration:none;display:block;margin-bottom:6px;">¿Prefieres entre semana?</a>
-      <span style="font-size:17px;color:rgba(255,255,255,0.75);">Los martes a las 18:30 y los miércoles a las 9:30 practicamos en nuestra sala del centro, en Calle Diana 22, en grupo de máximo 8 personas. <a href="/yoga-centro-denia.html" style="color:#3DBBBB;">Ver las clases del centro →</a></span>
-    </div>
+    <p class="body">Todo el año, cada sábado a las 8:30h: una clase de una hora para volver al cuerpo, respirar y practicar. Todos los niveles, sin experiencia previa. Las clases son en español e inglés. <a href="/agenda.html" style="color:#3DBBBB;">Ver las próximas clases →</a></p>
 
 
     <div class="priv-box">
       <a href="/privadas.html" style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#3DBBBB;text-decoration:none;display:block;margin-bottom:6px;">Clase particular</a>
       <span style="font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:#fff;">65€</span>
-      <span style="font-size:15px;color:rgba(255,255,255,0.55);"> por persona, +15€ persona adicional, en tu casa, en la playa o en nuestra sala del centro →</span>
+      <span style="font-size:15px;color:rgba(255,255,255,0.55);"> por persona, +15€ persona adicional, en tu casa o en la playa →</span>
     </div>
 
     <a href="https://maps.google.com/?q=Los+Baños+Sunshine+Denia+Carrer+Riu+Grande+12" target="_blank" class="mapa-btn">
@@ -344,11 +318,11 @@
       <!-- Campos clase grupal -->
       <div id="campos-grupal" style="display:none;">
         <div class="fg">
-          <label for="fecha">¿Qué día quieres venir?</label>
+          <label for="fecha">¿Qué sábado quieres venir?</label>
           <input type="date" id="fecha" onchange="actualizarHoras()"/>
         </div>
         <input type="hidden" id="hora" value=""/>
-        <p id="hora-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Martes de 18:30 a 19:30 y miércoles de 9:30 a 10:30 en el centro · Sábados de 8:30 a 9:30 en la playa.</p>
+        <p id="hora-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">La clase es de 8:30 a 9:30h.</p>
         <div class="fg">
           <label for="bono">Precio</label>
           <select id="bono">
@@ -388,14 +362,11 @@
           Esto es solo para reservar tu plaza, no vuelve a cobrarte, tu bono ya está pagado.
         </p>
         <div class="fg">
-          <label for="fecha-bono">¿Qué día quieres venir?</label>
+          <label for="fecha-bono">¿Qué sábado quieres venir?</label>
           <input type="date" id="fecha-bono" onchange="actualizarHorasBono()"/>
         </div>
         <input type="hidden" id="hora-bono" value=""/>
-        <p id="hora-bono-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">Martes de 18:30 a 19:30 y miércoles de 9:30 a 10:30 en el centro · Sábados de 8:30 a 9:30 en la playa.</p>
-      </div>
-      <div id="esterilla-wrap" style="display:none;margin:0 0 20px;">
-        <label for="esterilla" style="display:flex;align-items:flex-start;gap:12px;font-size:19px;font-weight:300;color:rgba(255,255,255,0.9);line-height:1.5;cursor:pointer;"><input type="checkbox" id="esterilla" style="width:22px;height:22px;margin-top:4px;accent-color:#3DBBBB;flex:none;"/> Necesito esterilla (en la sala hay esterillas, solo dinos si quieres una)</label>
+        <p id="hora-bono-info" style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.6;margin:-8px 0 24px;">La clase es de 8:30 a 9:30h.</p>
       </div>
       <div id="error-12h-bono" class="error-nota">⚠️ Esta clase empieza en menos de 12 horas. Por favor elige otra fecha o escríbenos directamente por WhatsApp.</div>
 
@@ -446,7 +417,7 @@
 </style>
   <img class="vf-logo" src="/images/logo.png" width="72" height="72" alt="Viva Community Yoga" loading="lazy">
   <div class="vf-name">Viva Community Yoga</div>
-  <p class="vf-txt">Yoga en Dénia, todo el año · Sala Perfect Balance, Calle Diana 22, Dénia (martes y miércoles) · Los Baños Sunshine, Carrer Riu Grande 12 (sábados)</p>
+  <p class="vf-txt">Yoga en Dénia, todo el año · Los Baños Sunshine, Carrer Riu Grande 12</p>
   <p class="vf-txt">Profesoras: <a href="https://natideprati.com">Nati</a> y <a href="https://naylinnunez.com">Naylín</a></p>
   <div class="vf-social">
     <a href="https://www.instagram.com/vivacommunityyoga" target="_blank" rel="noopener" aria-label="Instagram de Viva Community Yoga"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
@@ -454,7 +425,7 @@
     <a href="https://g.page/r/CcWlaGu4fJIvECE" target="_blank" rel="noopener" aria-label="Viva Community Yoga en Google Maps"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></a>
   </div>
   <div class="vf-links"><a href="https://g.page/r/CcWlaGu4fJIvECE/review" target="_blank" rel="noopener">★ Déjanos una reseña en Google</a></div>
-  <div class="vf-links"><a href="/yoga-centro-denia.html">Yoga en el centro de Dénia</a> · <a href="/agenda.html">Calendario</a> · <a href="/faq.html">Preguntas frecuentes</a> · <a href="/donde-hacer-yoga-en-denia.html">Dónde hacer yoga en Dénia</a></div>
+  <div class="vf-links"><a href="/agenda.html">Calendario</a> · <a href="/faq.html">Preguntas frecuentes</a> · <a href="/donde-hacer-yoga-en-denia.html">Dónde hacer yoga en Dénia</a></div>
   <div class="vf-links vf-legal"><a href="/aviso-legal.html">Aviso legal</a> · <a href="/politica-de-privacidad.html">Privacidad</a> · <a href="/politica-de-cookies.html">Cookies</a></div>
 </footer>
 
@@ -474,8 +445,6 @@
     privada:'https://buy.stripe.com/bJe28s9H6chV0ce4XwdZ60t'
   };
   var CLASE_DATES = ['2026-09-19','2026-09-26','2026-10-03','2026-10-10','2026-10-17','2026-10-24','2026-10-31','2026-11-07','2026-11-14','2026-11-21','2026-11-28','2026-12-05','2026-12-19','2027-01-16','2027-01-23','2027-01-30','2027-02-06','2027-02-13','2027-02-20','2027-02-27','2027-03-06','2027-03-13','2027-03-20','2027-03-27'];
-  var MIERCOLES_DATES = ['2026-12-16','2026-12-23','2027-01-13','2027-01-20','2027-01-27','2027-02-03','2027-02-10','2027-02-17','2027-02-24','2027-03-03','2027-03-10','2027-03-17','2027-03-24','2027-03-31'];
-  var MARTES_DATES = ['2026-12-15','2026-12-22','2027-01-19','2027-01-26','2027-02-02','2027-02-09','2027-02-16','2027-02-23','2027-03-02','2027-03-09','2027-03-16','2027-03-23','2027-03-30'];
 
   function mostrarCampos() {
     var tipo = document.getElementById('tipo').value;
@@ -489,45 +458,23 @@
       document.getElementById('fecha-bono').min = minStr;
     }
     var btn = document.getElementById('sub-btn');
-    toggleEsterilla();
     btn.textContent = tipo === 'bono-existente' ? 'Reservar mi plaza →' : 'Pagar y reservar plaza →';
   }
 
-  // Clases los martes (18:30h) y los miércoles (9:30h) en la sala del centro, y los sábados (8:30h, playa). La hora se asigna sola al elegir la fecha
+  // Solo hay una clase los sábados (8:30h), así que la hora se asigna sola al elegir la fecha
   function actualizarHorarioSelect(fechaVal, horaInput) {
     var info = document.getElementById(horaInput.id + '-info');
     horaInput.value = '';
-    if (!fechaVal) { info.textContent = 'Martes de 18:30 a 19:30 y miércoles de 9:30 a 10:30 en el centro · Sábados de 8:30 a 9:30 en la playa.'; toggleEsterilla(); return; }
+    if (!fechaVal) { info.textContent = 'La clase es de 8:30 a 9:30h.'; return; }
     if (fechaVal === '2026-11-28') {
       horaInput.value = '10:30h';
       info.textContent = '🌊 Sábado 28 nov: clase a las 10:30h en la playa de Els Molins (ese día no es en Los Baños Sunshine).';
     } else if (CLASE_DATES.indexOf(fechaVal) > -1) {
       horaInput.value = '8:30h';
-      info.textContent = '🌅 Sábado a las 8:30h en la playa, en Los Baños Sunshine. Clase de una hora.';
-    } else if (MIERCOLES_DATES.indexOf(fechaVal) > -1) {
-      horaInput.value = '9:30h';
-      info.textContent = '🌿 Miércoles de 9:30 a 10:30 en la sala Perfect Balance, Calle Diana 22 (planta 1), en el centro de Dénia. Grupo de máximo 8 personas. La clase se confirma a partir de 4 personas, y si no llegamos te avisamos por WhatsApp el día antes.';
-    } else if (MARTES_DATES.indexOf(fechaVal) > -1) {
-      horaInput.value = '18:30h';
-      info.textContent = '🌙 Martes de 18:30 a 19:30 en la sala Perfect Balance, Calle Diana 22 (planta 1), en el centro de Dénia. Grupo de máximo 8 personas. La clase se confirma a partir de 4 personas, y si no llegamos te avisamos por WhatsApp el día antes.';
+      info.textContent = '🌅 Sábado a las 8:30h, clase de una hora.';
     } else {
-      info.textContent = 'Ese día no hay clase. Elige un martes, un miércoles o un sábado del calendario.';
+      info.textContent = 'Ese día no hay clase. Elige un sábado del calendario.';
     }
-    toggleEsterilla();
-  }
-
-  function esMiercoles(f) { return MIERCOLES_DATES.indexOf(f) > -1 || MARTES_DATES.indexOf(f) > -1; }
-  function fechaActiva() {
-    var t = document.getElementById('tipo').value;
-    return t === 'bono-existente' ? document.getElementById('fecha-bono').value : (t === 'grupal' ? document.getElementById('fecha').value : '');
-  }
-  function toggleEsterilla() {
-    var w = document.getElementById('esterilla-wrap');
-    if (w) w.style.display = esMiercoles(fechaActiva()) ? 'block' : 'none';
-  }
-  function extraMiercoles(f) {
-    if (!esMiercoles(f)) return '';
-    return ' | Sala Perfect Balance, Calle Diana 22' + (document.getElementById('esterilla').checked ? ' | Necesita esterilla' : '');
   }
 
   function actualizarHoras() {
@@ -570,10 +517,10 @@
     if (tipo === 'bono-existente') {
       var fechaB = document.getElementById('fecha-bono').value;
       var horaB = document.getElementById('hora-bono').value;
-      if (!fechaB || !horaB || horaB === '') { alert('Por favor elige un día con clase.'); return; }
+      if (!fechaB || !horaB || horaB === '') { alert('Por favor elige un sábado con clase.'); return; }
       if (!validar12h(fechaB, horaB)) { document.getElementById('error-12h-bono').style.display = 'block'; return; }
       document.getElementById('error-12h-bono').style.display = 'none';
-      var resumenBono = nombre + ' | ' + tel + ' | ' + fechaB + ' ' + horaB + extraMiercoles(fechaB) + ' | Reserva con bono ya comprado (sin cobro)';
+      var resumenBono = nombre + ' | ' + tel + ' | ' + fechaB + ' ' + horaB + ' | Reserva con bono ya comprado (sin cobro)';
 
       fetch('https://formspree.io/f/mwvdlgyv', {
         method: 'POST',
@@ -592,11 +539,11 @@
       var fecha = document.getElementById('fecha').value;
       var hora = document.getElementById('hora').value;
       var bono = document.getElementById('bono').value;
-      if (!fecha || !hora || hora === '') { alert('Por favor elige un día con clase.'); return; }
+      if (!fecha || !hora || hora === '') { alert('Por favor elige un sábado con clase.'); return; }
       if (!validar12h(fecha, hora)) { document.getElementById('error-12h').style.display = 'block'; return; }
       document.getElementById('error-12h').style.display = 'none';
       var bonoLabel = {'suelta':'Clase suelta 15€','bono3':'Bono 3 clases 40€','bono5':'Bono 5 clases 60€'}[bono];
-      resumen = nombre + ' | ' + tel + ' | ' + fecha + ' ' + hora + extraMiercoles(fecha) + ' | ' + bonoLabel;
+      resumen = nombre + ' | ' + tel + ' | ' + fecha + ' ' + hora + ' | ' + bonoLabel;
       stripeUrl = STRIPE[bono] + '?client_reference_id=' + encodeURIComponent(resumen);
     } else {
       var sel = document.getElementById('personas-privada');

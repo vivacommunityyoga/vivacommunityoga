@@ -44,7 +44,7 @@
   .nav-burger span { width: 24px; height: 2px; background: #fff; display: block; transition: 0.2s; }
   .nav-mobile { display: none; }
 
-  @media (max-width: 1180px) {
+  @media (max-width: 900px) {
     .nav-links { display: none; }
     .navbar .nav-right > .nav-lang, .navbar .nav-right > .nav-book { display: none; }
     .nav-burger { display: flex; }
@@ -175,7 +175,7 @@
 </style>
 
 <!-- SEO -->
-<meta name="description" content="Yoga privado en Dénia, en tu alojamiento, tu urbanización, la playa que elijas o nuestra sala de la calle Diana. Individual o en pareja, desde 65€.">
+<meta name="description" content="Yoga privado en Dénia, en tu alojamiento, tu urbanización o la playa que elijas. Clase individual o en pareja, adaptada a ti. Desde 65€.">
 <meta name="keywords" content="yoga privado Dénia, clases de yoga individuales Dénia, yoga a domicilio Dénia, yoga en pareja Dénia, yoga Dénia, yoga en Dénia">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Viva Community Yoga">
@@ -186,7 +186,7 @@
 
 <!-- Open Graph -->
 <meta property="og:title" content="Yoga Privado en Dénia · Viva Community Yoga">
-<meta property="og:description" content="Una clase de yoga hecha a tu medida, donde tú decidas... tu alojamiento, tu urbanización, la playa o nuestra sala del centro. Individual o en pareja, desde 65€.">
+<meta property="og:description" content="Una clase de yoga hecha a tu medida, donde tú decidas: tu alojamiento, tu urbanización o la playa. Individual o en pareja, desde 65€.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vivacommunityyoga.com/privadas.html">
 <meta property="og:locale" content="es_ES">
@@ -203,8 +203,19 @@
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Yoga privado en Dénia",
-  "description": "Clases de yoga privadas, individuales o en pareja, en el alojamiento, urbanización o playa que el cliente elija en Dénia, o en la sala de Viva Community Yoga en Calle Diana 22, en el centro de Dénia.",
-  "provider": {"@id": "https://vivacommunityyoga.com/#business"},
+  "description": "Clases de yoga privadas, individuales o en pareja, en el alojamiento, urbanización o playa que el cliente elija en Dénia.",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Viva Community Yoga",
+    "telephone": "+34635993658",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carrer Riu Grande 12",
+      "addressLocality": "Dénia",
+      "addressRegion": "Alicante",
+      "addressCountry": "ES"
+    }
+  },
   "areaServed": "Dénia",
   "offers": [
     { "@type": "Offer", "price": "65", "priceCurrency": "EUR", "description": "Clase privada, 1 persona" },
@@ -226,8 +237,7 @@
   <nav class="navbar">
     <a href="/" class="nav-logo">Viva Community Yoga</a>
     <ul class="nav-links">
-      <li><a href="/yoga-centro-denia.html">Yoga en el centro</a></li>
-    <li><a href="/yoga-en-la-playa.html">Yoga en la playa</a></li>
+      <li><a href="/yoga-en-la-playa.html">Yoga en la playa</a></li>
       <li><a href="/privadas.html">Clases privadas</a></li>
       <li><a href="/yoga-for-life/">Yoga For Life</a></li>
       <li><a href="/agenda.html">Calendario</a></li>
@@ -243,8 +253,7 @@
   </nav>
   <div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
   <div class="nav-mobile" id="navMobile">
-    <a href="/yoga-centro-denia.html">Yoga en el centro</a>
-  <a href="/yoga-en-la-playa.html">Yoga en la playa</a>
+    <a href="/yoga-en-la-playa.html">Yoga en la playa</a>
     <a href="/privadas.html">Clases privadas</a>
     <a href="/yoga-for-life/">Yoga For Life</a>
     <a href="/agenda.html">Calendario</a>
@@ -260,7 +269,7 @@
   </script>
   <a href="/" class="back">← Viva Community Yoga</a>
   <h1>Yoga privado en Dénia</h1>
-  <p>En tu alojamiento, tu urbanización, la playa que elijas o nuestro espacio de la calle Diana, en el centro. Individual o en pareja, sin compartir esterilla con nadie más, a tu ritmo.</p>
+  <p>En tu alojamiento, tu urbanización o la playa que elijas. Individual o en pareja, sin compartir esterilla con nadie más, a tu ritmo.</p>
 </section>
 
 <section style="background:var(--cr)">
@@ -312,7 +321,7 @@
     <div class="line"></div>
     <div class="info-box">
       <p>No tenemos un horario cerrado para las clases privadas — <strong>buscamos juntas el mejor momento para ti</strong>, con un mínimo de 12 horas de antelación para poder prepararlo bien.</p>
-      <p style="margin-top:16px;">El lugar también lo eliges tú... <strong>tu urbanización, tu casa, la playa que prefieras</strong> en Dénia, <strong>o nuestro espacio de la <a href="/yoga-centro-denia.html" style="color:inherit;">calle Diana 22</a></strong>, en el centro, si prefieres una sala tranquila.</p>
+      <p style="margin-top:16px;">El lugar también lo eliges tú: <strong>tu urbanización, tu casa, o la playa que prefieras</strong> en Dénia.</p>
     </div>
     <a href="https://wa.me/34635993658?text=Hola%2C%20me%20interesa%20una%20clase%20de%20yoga%20privada%20en%20D%C3%A9nia." target="_blank" class="mapa-btn">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -463,7 +472,7 @@
 </style>
   <img class="vf-logo" src="/images/logo.png" width="72" height="72" alt="Viva Community Yoga" loading="lazy">
   <div class="vf-name">Viva Community Yoga</div>
-  <p class="vf-txt">Yoga en Dénia, todo el año · Sala Perfect Balance, Calle Diana 22, Dénia (martes y miércoles) · Los Baños Sunshine, Carrer Riu Grande 12 (sábados)</p>
+  <p class="vf-txt">Yoga en Dénia, todo el año · Los Baños Sunshine, Carrer Riu Grande 12</p>
   <p class="vf-txt">Profesoras: <a href="https://natideprati.com">Nati</a> y <a href="https://naylinnunez.com">Naylín</a></p>
   <div class="vf-social">
     <a href="https://www.instagram.com/vivacommunityyoga" target="_blank" rel="noopener" aria-label="Instagram de Viva Community Yoga"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
@@ -471,7 +480,7 @@
     <a href="https://g.page/r/CcWlaGu4fJIvECE" target="_blank" rel="noopener" aria-label="Viva Community Yoga en Google Maps"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></a>
   </div>
   <div class="vf-links"><a href="https://g.page/r/CcWlaGu4fJIvECE/review" target="_blank" rel="noopener">★ Déjanos una reseña en Google</a></div>
-  <div class="vf-links"><a href="/yoga-centro-denia.html">Yoga en el centro de Dénia</a> · <a href="/agenda.html">Calendario</a> · <a href="/faq.html">Preguntas frecuentes</a> · <a href="/donde-hacer-yoga-en-denia.html">Dónde hacer yoga en Dénia</a></div>
+  <div class="vf-links"><a href="/agenda.html">Calendario</a> · <a href="/faq.html">Preguntas frecuentes</a> · <a href="/donde-hacer-yoga-en-denia.html">Dónde hacer yoga en Dénia</a></div>
   <div class="vf-links vf-legal"><a href="/aviso-legal.html">Aviso legal</a> · <a href="/politica-de-privacidad.html">Privacidad</a> · <a href="/politica-de-cookies.html">Cookies</a></div>
 </footer>
 
